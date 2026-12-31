@@ -30,9 +30,7 @@ repositories {
 
 dependencies {
 	implementation "net.fabricmc:fabric-language-kotlin:1.14.4+kotlin.2.5.0"
-	implementation "com.nexrism:meadowcompose:1.0.0"
-	// Optional: puts MeadowCompose inside your jar, so players do not install it separately.
-	// include "com.nexrism:meadowcompose:1.0.0"
+	implementation "maven.modrinth:meadowcompose:1.0.0+26.4.1"
 }
 ```
 
