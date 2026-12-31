@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "meadowcompose",
+	"version": "${version}",
+	"name": "MeadowCompose",
+	"description": "A UI rendering library for client mods, built on the Compose runtime. Adds nothing visible on its own.",
+	"authors": ["Nexrism"],
+	"license": "LGPL-3.0-only",
+	"icon": "assets/meadowcompose/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			{
+				"value": "com.nexrism.meadowcompose.MeadowCompose",
+				"adapter": "kotlin"
+			}
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4.1",
+		"java": ">=25",
+		"fabric-api": "*",
+		"fabric-language-kotlin": ">=1.14.4+kotlin.2.5.0"
+	},
+	"custom": {
+		"modmenu": {
+			"badges": ["library"]
+		}
+	}
+}

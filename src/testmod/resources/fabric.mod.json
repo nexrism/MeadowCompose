@@ -1,0 +1,12 @@
+{
+	"schemaVersion": 1,
+	"id": "meadowcompose-testmod",
+	"version": "1.0.0",
+	"name": "MeadowCompose Test Mod",
+	"environment": "client",
+	"entrypoints": {
+		"client": [{ "value": "com.nexrism.meadowcompose.testmod.DemoMod", "adapter": "kotlin" }],
+		"fabric-client-gametest": [{ "value": "com.nexrism.meadowcompose.testmod.DemoGameTest", "adapter": "kotlin" }, { "value": "com.nexrism.meadowcompose.testmod.EmbeddedGameTest", "adapter": "kotlin" }]
+	},
+	"depends": { "meadowcompose": "*" }
+}
